@@ -1,0 +1,13 @@
+{
+  "name": "automated-htmls-selection",
+  "version": "1.0.0",
+  "description": "Run selection.js on HTML files via headless browser",
+  "type": "module",
+  "scripts": {
+    "run-selection": "node run-selection.js",
+    "postinstall": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
